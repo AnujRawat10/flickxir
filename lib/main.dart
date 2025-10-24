@@ -1,48 +1,73 @@
 import 'package:flutter/material.dart';
-import 'package:provider/provider.dart';
-import 'services/api_client.dart';
-import 'services/auth_service.dart';
-import 'providers/auth_provider.dart';
-import 'ui/page/auth/phone_page.dart';
+// import 'package:provider/provider.dart';
+// import 'providers/auth_provider.dart';
+import 'ui/pages/auth/phone_page.dart';
+import 'ui/pages/home/home_page.dart';
 
 void main() {
-  final api = ApiClient();
-  runApp(
-    ChangeNotifierProvider(
-      create: (_) => AuthProvider(AuthService(api)),
-      child: const MyApp(),
-    ),
-  );
+  runApp(const MyApp());
 }
+
+// Set this to true to skip login and go directly to home
+const bool skipLogin = true;
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'FlickXir Auth',
+      title: 'Blinkit Clone',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFF7DD3C0),
+          primary: const Color(0xFF7DD3C0),
+          secondary: const Color(0xFF3D6B64),
+        ),
         useMaterial3: true,
-        inputDecorationTheme: const InputDecorationTheme(border: OutlineInputBorder()),
+        appBarTheme: const AppBarTheme(
+          backgroundColor: Colors.white,
+          elevation: 0,
+          iconTheme: IconThemeData(color: Colors.black87),
+          titleTextStyle: TextStyle(
+            color: Colors.black87,
+            fontSize: 18,
+            fontWeight: FontWeight.w600,
+          ),
+        ),
+        filledButtonTheme: FilledButtonThemeData(
+          style: FilledButton.styleFrom(
+            backgroundColor: const Color(0xFF7DD3C0),
+            foregroundColor: Colors.white,
+            minimumSize: const Size(double.infinity, 50),
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(12),
+            ),
+          ),
+        ),
+        inputDecorationTheme: InputDecorationTheme(
+          filled: true,
+          fillColor: Colors.grey[100],
+          border: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(12),
+            borderSide: BorderSide.none,
+          ),
+          enabledBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(12),
+            borderSide: BorderSide.none,
+          ),
+          focusedBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(12),
+            borderSide: const BorderSide(color: Color(0xFF7DD3C0), width: 2),
+          ),
+          errorBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(12),
+            borderSide: const BorderSide(color: Colors.red, width: 1),
+          ),
+        ),
       ),
-      initialRoute: PhonePage.route,
-      routes: {
-        PhonePage.route: (_) => const PhonePage(),
-        '/home': (_) => const HomePage(),
-      },
-    );
-  }
-}
-
-class HomePage extends StatelessWidget {
-  const HomePage({super.key});
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('Home')),
-      body: const Center(child: Text('Logged in via your backend ✅')),
+      home: skipLogin ? HomePage() : PhonePage(),
     );
   }
 }
