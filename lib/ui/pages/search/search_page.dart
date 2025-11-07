@@ -13,26 +13,26 @@ class _SearchPageState extends State<SearchPage> {
   bool _isSearching = false;
 
   final List<String> _recentSearches = [
-    'Milk',
-    'Bread',
-    'Eggs',
-    'Butter',
+    'Paracetamol',
+    'Vitamin D',
+    'Bandages',
+    'Hand Sanitizer',
   ];
 
   final List<String> _popularSearches = [
-    'Amul Butter',
-    'Mother Dairy Milk',
-    'Brown Bread',
-    'Fresh Vegetables',
-    'Organic Eggs',
-    'Cheese Slices',
+    'Dolo 650',
+    'Crocin Advance',
+    'Vitamin C Tablets',
+    'Face Masks',
+    'First Aid Kit',
+    'Vicks Vaporub',
   ];
 
   final List<Map<String, String>> _searchResults = [
-    {'name': 'Amul Gold Milk', 'weight': '500 ml', 'price': '₹31', 'image': '🥛'},
-    {'name': 'Mother Dairy Curd', 'weight': '400 g', 'price': '₹38', 'image': '🥣'},
-    {'name': 'Harvest Gold Bread', 'weight': '400 g', 'price': '₹35', 'image': '🍞'},
-    {'name': 'Amul Butter', 'weight': '100 g', 'price': '₹56', 'image': '🧈'},
+    {'name': 'Dolo 650 Tablet', 'weight': '15 tablets', 'price': '₹35', 'image': '💊'},
+    {'name': 'Vicks Vaporub', 'weight': '50 ml', 'price': '₹115', 'image': '🧴'},
+    {'name': 'Band-Aid Strips', 'weight': '10 strips', 'price': '₹85', 'image': '🩹'},
+    {'name': 'Vitamin D3 Tablets', 'weight': '30 tablets', 'price': '₹250', 'image': '💉'},
   ];
 
   @override
@@ -45,7 +45,7 @@ class _SearchPageState extends State<SearchPage> {
     setState(() {
       _isSearching = query.isNotEmpty;
     });
-    // TODO: Call API to search products
+    // TODO: Call API to search medicines
   }
 
   @override
@@ -57,7 +57,7 @@ class _SearchPageState extends State<SearchPage> {
           controller: _searchController,
           autofocus: true,
           decoration: InputDecoration(
-            hintText: 'Search for products...',
+            hintText: 'Search for medicines...',
             border: InputBorder.none,
             hintStyle: TextStyle(color: Colors.grey[400]),
           ),
@@ -187,7 +187,7 @@ class _SearchPageState extends State<SearchPage> {
         Padding(
           padding: const EdgeInsets.all(16),
           child: Text(
-            'Found ${_searchResults.length} products',
+            'Found ${_searchResults.length} medicines',
             style: TextStyle(
               fontSize: 14,
               color: Colors.grey[600],

@@ -15,18 +15,18 @@ class _BannerCarouselState extends State<BannerCarousel> {
 
   final List<Map<String, dynamic>> _banners = [
     {
-      'title': 'Mega Diwali Sale',
-      'subtitle': 'Up to 50% off on all items',
-      'color': Colors.red[100],
+      'title': 'Health Sale',
+      'subtitle': 'Up to 30% off on essential medicines',
+      'color': Colors.blue[100],
     },
     {
-      'title': 'Fresh Vegetables',
-      'subtitle': 'Farm fresh, delivered in 15 mins',
+      'title': 'Vitamin Boost',
+      'subtitle': 'Stock up on vitamins & supplements',
       'color': Colors.green[100],
     },
     {
-      'title': 'Super Saver Combo',
-      'subtitle': 'Save big on combo packs',
+      'title': 'First Aid Kit',
+      'subtitle': 'Complete kit at special prices',
       'color': Colors.orange[100],
     },
   ];

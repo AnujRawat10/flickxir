@@ -8,28 +8,28 @@ class CartPage extends StatefulWidget {
 }
 
 class _CartPageState extends State<CartPage> {
-  // Dummy cart items
+  // Dummy cart items with medicines
   final List<Map<String, dynamic>> _cartItems = [
     {
-      'name': 'Amul Gold Milk',
-      'weight': '500 ml',
-      'price': 31,
-      'quantity': 2,
-      'image': '🥛',
-    },
-    {
-      'name': 'Mother Dairy Curd',
-      'weight': '400 g',
-      'price': 38,
-      'quantity': 1,
-      'image': '🥣',
-    },
-    {
-      'name': 'Harvest Gold Bread',
-      'weight': '400 g',
+      'name': 'Dolo 650 Tablet',
+      'weight': '15 tablets',
       'price': 35,
+      'quantity': 2,
+      'image': '💊',
+    },
+    {
+      'name': 'Vicks Vaporub',
+      'weight': '50 ml',
+      'price': 115,
       'quantity': 1,
-      'image': '🍞',
+      'image': '🧴',
+    },
+    {
+      'name': 'Band-Aid Strips',
+      'weight': '10 strips',
+      'price': 85,
+      'quantity': 1,
+      'image': '🩹',
     },
   ];
 
@@ -76,6 +76,14 @@ class _CartPageState extends State<CartPage> {
                     style: TextStyle(
                       fontSize: 18,
                       color: Colors.grey[600],
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    'Add medicines to get started',
+                    style: TextStyle(
+                      fontSize: 14,
+                      color: Colors.grey[500],
                     ),
                   ),
                 ],

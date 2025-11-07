@@ -21,7 +21,7 @@ class _HomePageState extends State<HomePage> {
   final List<Widget> _pages = [
     const HomeContent(),
     const CartPage(),
-    const CategoryProductsPage(categoryName: 'All Categories'),
+    const CategoryProductsPage(categoryName: 'All Medicines'),
     const OrdersPage(),
   ];
 
@@ -44,14 +44,14 @@ class _HomePageState extends State<HomePage> {
             label: 'Home',
           ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.shopping_bag_outlined),
-            activeIcon: Icon(Icons.shopping_bag),
+            icon: Icon(Icons.shopping_cart_outlined),
+            activeIcon: Icon(Icons.shopping_cart),
             label: 'Cart',
           ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.grid_view_outlined),
-            activeIcon: Icon(Icons.grid_view),
-            label: 'Categories',
+            icon: Icon(Icons.medication_outlined),
+            activeIcon: Icon(Icons.medication),
+            label: 'Medicines',
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.receipt_long_outlined),
@@ -150,7 +150,7 @@ class HomeContent extends StatelessWidget {
                         const Icon(Icons.search, color: Color(0xFF7DD3C0)),
                         const SizedBox(width: 12),
                         Text(
-                          'Search for products...',
+                          'Search for medicines...',
                           style: TextStyle(
                             fontSize: 16,
                             color: Colors.grey[400],
@@ -210,33 +210,33 @@ class HomeContent extends StatelessWidget {
                 ),
                 delegate: SliverChildListDelegate([
                   CategoryCard(
-                    name: 'Dairy & Breakfast',
-                    imageUrl: '🥛',
+                    name: 'Pain Relief',
+                    imageUrl: '💊',
                     color: Colors.blue[50]!,
                   ),
                   CategoryCard(
-                    name: 'Vegetables & Fruits',
-                    imageUrl: '🥬',
+                    name: 'Cold & Cough',
+                    imageUrl: '🤧',
                     color: Colors.green[50]!,
                   ),
                   CategoryCard(
-                    name: 'Snacks & Drinks',
-                    imageUrl: '🍪',
+                    name: 'Vitamins & Supplements',
+                    imageUrl: '💉',
                     color: Colors.orange[50]!,
                   ),
                   CategoryCard(
-                    name: 'Bakery & Biscuits',
-                    imageUrl: '🍞',
+                    name: 'First Aid',
+                    imageUrl: '🩹',
                     color: Colors.amber[50]!,
-                  ),
-                  CategoryCard(
-                    name: 'Instant & Frozen',
-                    imageUrl: '🍕',
-                    color: Colors.red[50]!,
                   ),
                   CategoryCard(
                     name: 'Personal Care',
                     imageUrl: '🧴',
+                    color: Colors.red[50]!,
+                  ),
+                  CategoryCard(
+                    name: 'Baby Care',
+                    imageUrl: '🍼',
                     color: Colors.purple[50]!,
                   ),
                 ]),
@@ -250,7 +250,7 @@ class HomeContent extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
                     const Text(
-                      'Dairy & Kitchen',
+                      'Essential Medicines',
                       style: TextStyle(
                         fontSize: 20,
                         fontWeight: FontWeight.bold,
@@ -283,28 +283,28 @@ class HomeContent extends StatelessWidget {
                 ),
                 delegate: SliverChildListDelegate([
                   const ProductCard(
-                    name: 'Amul Gold Milk',
-                    weight: '500 ml',
-                    price: '₹31',
-                    imageUrl: '🥛',
-                  ),
-                  const ProductCard(
-                    name: 'Mother Dairy Curd',
-                    weight: '400 g',
-                    price: '₹38',
-                    imageUrl: '🥣',
-                  ),
-                  const ProductCard(
-                    name: 'Harvest Gold Bread',
-                    weight: '400 g',
+                    name: 'Dolo 650 Tablet',
+                    weight: '15 tablets',
                     price: '₹35',
-                    imageUrl: '🍞',
+                    imageUrl: '💊',
                   ),
                   const ProductCard(
-                    name: 'Amul Butter',
-                    weight: '100 g',
-                    price: '₹56',
-                    imageUrl: '🧈',
+                    name: 'Vicks Vaporub',
+                    weight: '50 ml',
+                    price: '₹115',
+                    imageUrl: '🧴',
+                  ),
+                  const ProductCard(
+                    name: 'Crocin Advance',
+                    weight: '15 tablets',
+                    price: '₹45',
+                    imageUrl: '💊',
+                  ),
+                  const ProductCard(
+                    name: 'Band-Aid Strips',
+                    weight: '10 strips',
+                    price: '₹85',
+                    imageUrl: '🩹',
                   ),
                 ]),
               ),

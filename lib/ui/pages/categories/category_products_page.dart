@@ -10,16 +10,16 @@ class CategoryProductsPage extends StatefulWidget {
 }
 
 class _CategoryProductsPageState extends State<CategoryProductsPage> {
-  // Dummy products
+  // Dummy medicine products
   final List<Map<String, String>> _products = [
-    {'name': 'Amul Gold Milk', 'weight': '500 ml', 'price': '₹31', 'image': '🥛'},
-    {'name': 'Mother Dairy Curd', 'weight': '400 g', 'price': '₹38', 'image': '🥣'},
-    {'name': 'Amul Butter', 'weight': '100 g', 'price': '₹56', 'image': '🧈'},
-    {'name': 'Britannia Bread', 'weight': '400 g', 'price': '₹35', 'image': '🍞'},
-    {'name': 'Nestle Milk', 'weight': '1 L', 'price': '₹62', 'image': '🥛'},
-    {'name': 'Amul Cheese', 'weight': '200 g', 'price': '₹125', 'image': '🧀'},
-    {'name': 'Mother Dairy Paneer', 'weight': '200 g', 'price': '₹85', 'image': '🧈'},
-    {'name': 'Harvest Gold Bread', 'weight': '400 g', 'price': '₹35', 'image': '🍞'},
+    {'name': 'Dolo 650 Tablet', 'weight': '15 tablets', 'price': '₹35', 'image': '💊'},
+    {'name': 'Paracetamol 500mg', 'weight': '10 tablets', 'price': '₹12', 'image': '💊'},
+    {'name': 'Crocin Advance', 'weight': '15 tablets', 'price': '₹45', 'image': '💊'},
+    {'name': 'Vicks Vaporub', 'weight': '50 ml', 'price': '₹115', 'image': '🧴'},
+    {'name': 'Betadine Solution', 'weight': '100 ml', 'price': '₹145', 'image': '🧴'},
+    {'name': 'Band-Aid Strips', 'weight': '10 strips', 'price': '₹85', 'image': '🩹'},
+    {'name': 'Vitamin D3 Tablets', 'weight': '30 tablets', 'price': '₹250', 'image': '💉'},
+    {'name': 'Cetirizine 10mg', 'weight': '10 tablets', 'price': '₹25', 'image': '💊'},
   ];
 
   String _sortBy = 'Popular';

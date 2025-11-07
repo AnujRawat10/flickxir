@@ -72,7 +72,7 @@ class _OrdersPageState extends State<OrdersPage> {
                   ),
                   const SizedBox(height: 8),
                   Text(
-                    'Start shopping to see your orders here',
+                    'Start ordering medicines to see your orders here',
                     style: TextStyle(
                       fontSize: 14,
                       color: Colors.grey[500],
@@ -151,7 +151,7 @@ class _OrdersPageState extends State<OrdersPage> {
                               Row(
                                 children: [
                                   Icon(
-                                    Icons.shopping_bag_outlined,
+                                    Icons.medication_outlined,
                                     size: 18,
                                     color: Colors.grey[600],
                                   ),
