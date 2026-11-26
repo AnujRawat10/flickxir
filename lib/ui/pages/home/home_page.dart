@@ -33,7 +33,7 @@ class _HomePageState extends State<HomePage> {
         currentIndex: _currentIndex,
         onTap: (i) => setState(() => _currentIndex = i),
         type: BottomNavigationBarType.fixed,
-        selectedItemColor: const Color(0xFF7DD3C0),
+        selectedItemColor: const Color(0xFF2E7D7C),
         unselectedItemColor: Colors.grey,
         showSelectedLabels: true,
         showUnselectedLabels: true,
@@ -78,7 +78,8 @@ class HomeContent extends StatelessWidget {
             SliverAppBar(
               floating: true,
               backgroundColor: Colors.white,
-              elevation: 0,
+              elevation: 0.5,
+              shadowColor: Colors.grey.withOpacity(0.1),
               title: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -142,15 +143,16 @@ class HomeContent extends StatelessWidget {
                   child: Container(
                     padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
                     decoration: BoxDecoration(
-                      color: Colors.grey[100],
+                      color: Colors.grey[50],
                       borderRadius: BorderRadius.circular(12),
+                      border: Border.all(color: Colors.grey[200]!),
                     ),
                     child: Row(
                       children: [
-                        const Icon(Icons.search, color: Color(0xFF7DD3C0)),
+                        const Icon(Icons.search, color: Color(0xFF2E7D7C)),
                         const SizedBox(width: 12),
                         Text(
-                          'Search for medicines...',
+                          'Search for medicines, health products...',
                           style: TextStyle(
                             fontSize: 16,
                             color: Colors.grey[400],
@@ -189,7 +191,7 @@ class HomeContent extends StatelessWidget {
                       child: const Text(
                         'See all',
                         style: TextStyle(
-                          color: Color(0xFF7DD3C0),
+                          color: Color(0xFF2E7D7C),
                           fontWeight: FontWeight.w600,
                         ),
                       ),
@@ -262,7 +264,7 @@ class HomeContent extends StatelessWidget {
                       child: const Text(
                         'See all',
                         style: TextStyle(
-                          color: Color(0xFF7DD3C0),
+                          color: Color(0xFF2E7D7C),
                           fontWeight: FontWeight.w600,
                         ),
                       ),

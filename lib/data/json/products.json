@@ -1,0 +1,101 @@
+[
+  {
+    "id": "1",
+    "name": "Dolo 650 Tablet",
+    "description": "Effective pain relief and fever reducer. Contains Paracetamol 650mg.",
+    "weight": "15 tablets",
+    "price": "35",
+    "imageUrl": "💊",
+    "category": "Pain Relief",
+    "prescriptionRequired": false,
+    "inStock": true
+  },
+  {
+    "id": "2",
+    "name": "Vicks Vaporub",
+    "description": "Relieves cough, cold, and nasal congestion.",
+    "weight": "50 ml",
+    "price": "115",
+    "imageUrl": "🧴",
+    "category": "Cold & Cough",
+    "prescriptionRequired": false,
+    "inStock": true
+  },
+  {
+    "id": "3",
+    "name": "Crocin Advance",
+    "description": "Fast relief from headache, body pain, and fever.",
+    "weight": "15 tablets",
+    "price": "45",
+    "imageUrl": "💊",
+    "category": "Pain Relief",
+    "prescriptionRequired": false,
+    "inStock": true
+  },
+  {
+    "id": "4",
+    "name": "Band-Aid Strips",
+    "description": "Sterile adhesive bandages for wound protection.",
+    "weight": "10 strips",
+    "price": "85",
+    "imageUrl": "🩹",
+    "category": "First Aid",
+    "prescriptionRequired": false,
+    "inStock": true
+  },
+  {
+    "id": "5",
+    "name": "Paracetamol 500mg",
+    "description": "Effective for fever and mild pain relief.",
+    "weight": "10 tablets",
+    "price": "39",
+    "imageUrl": "💊",
+    "category": "Pain Relief",
+    "prescriptionRequired": false,
+    "inStock": true
+  },
+  {
+    "id": "6",
+    "name": "Amoxicillin 250mg",
+    "description": "Antibiotic used to treat bacterial infections.",
+    "weight": "14 capsules",
+    "price": "199",
+    "imageUrl": "💊",
+    "category": "Prescription",
+    "prescriptionRequired": true,
+    "inStock": true
+  },
+  {
+    "id": "7",
+    "name": "Vitamin D3 Drops",
+    "description": "Boosts bone and immune health.",
+    "weight": "30ml bottle",
+    "price": "299",
+    "imageUrl": "💉",
+    "category": "Vitamins & Supplements",
+    "prescriptionRequired": false,
+    "inStock": true
+  },
+  {
+    "id": "8",
+    "name": "Cough Syrup (120ml)",
+    "description": "Relieves dry and wet cough. Sugar-free formula.",
+    "weight": "120 ml",
+    "price": "149",
+    "imageUrl": "🧴",
+    "category": "Cold & Cough",
+    "prescriptionRequired": false,
+    "inStock": true
+  },
+  {
+    "id": "9",
+    "name": "Insulin Pen 100IU/ml",
+    "description": "Fast-acting insulin for diabetes management.",
+    "weight": "3ml cartridge",
+    "price": "999",
+    "imageUrl": "💉",
+    "category": "Prescription",
+    "prescriptionRequired": true,
+    "inStock": true
+  }
+]

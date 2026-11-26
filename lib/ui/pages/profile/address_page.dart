@@ -65,7 +65,7 @@ class _AddressPageState extends State<AddressPage> {
                     borderRadius: BorderRadius.circular(12),
                     border: Border.all(
                       color: address['isDefault']
-                          ? const Color(0xFF7DD3C0)
+                          ? const Color(0xFF2E7D7C)
                           : Colors.grey[300]!,
                       width: address['isDefault'] ? 2 : 1,
                     ),
@@ -83,7 +83,7 @@ class _AddressPageState extends State<AddressPage> {
                                 vertical: 6,
                               ),
                               decoration: BoxDecoration(
-                                color: const Color(0xFF7DD3C0).withOpacity(0.1),
+                                color: const Color(0xFF2E7D7C).withOpacity(0.1),
                                 borderRadius: BorderRadius.circular(6),
                               ),
                               child: Text(
@@ -91,7 +91,7 @@ class _AddressPageState extends State<AddressPage> {
                                 style: const TextStyle(
                                   fontSize: 12,
                                   fontWeight: FontWeight.w600,
-                                  color: Color(0xFF7DD3C0),
+                                  color: Color(0xFF2E7D7C),
                                 ),
                               ),
                             ),
@@ -155,9 +155,9 @@ class _AddressPageState extends State<AddressPage> {
                                 icon: const Icon(Icons.edit_outlined, size: 18),
                                 label: const Text('Edit'),
                                 style: OutlinedButton.styleFrom(
-                                  foregroundColor: const Color(0xFF7DD3C0),
+                                  foregroundColor: const Color(0xFF2E7D7C),
                                   side: const BorderSide(
-                                    color: Color(0xFF7DD3C0),
+                                    color: Color(0xFF2E7D7C),
                                   ),
                                 ),
                               ),
@@ -214,7 +214,7 @@ class _AddressPageState extends State<AddressPage> {
         onPressed: () {
           // TODO: Add new address
         },
-        backgroundColor: const Color(0xFF7DD3C0),
+        backgroundColor: const Color(0xFF2E7D7C),
         icon: const Icon(Icons.add),
         label: const Text('Add Address'),
       ),

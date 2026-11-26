@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "title": "Health Sale",
+    "subtitle": "Up to 30% off on essential medicines",
+    "color": "#BBDEFB",
+    "imageUrl": "",
+    "link": "",
+    "active": true
+  },
+  {
+    "id": "2",
+    "title": "Vitamin Boost",
+    "subtitle": "Stock up on vitamins & supplements",
+    "color": "#C8E6C9",
+    "imageUrl": "",
+    "link": "",
+    "active": true
+  },
+  {
+    "id": "3",
+    "title": "First Aid Kit",
+    "subtitle": "Complete kit at special prices",
+    "color": "#FFE0B2",
+    "imageUrl": "",
+    "link": "",
+    "active": true
+  }
+]

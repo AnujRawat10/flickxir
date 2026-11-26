@@ -1,5 +1,5 @@
 name: flickxir
-description: "A new Flutter project."
+description: "MediConnect - Professional pharmacy delivery partner app connecting pharmacies with customers."
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
 version: 1.0.0+1
@@ -27,6 +27,26 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
 
 flutter:
   uses-material-design: true
+
+  assets:
+    - lib/assets/logo.png
+    - lib/data/json/products.json
+    - lib/data/json/categories.json
+    - lib/data/json/banners.json
+    - lib/data/json/cart_items.json
+    - lib/data/json/orders.json
+    - lib/data/json/addresses.json
+
+# App icon configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "lib/assets/logo.png"
+  background_color: "#2E7D7C"
+  adaptive_icon_background: "#2E7D7C"
+  adaptive_icon_foreground: "lib/assets/logo.png"
+  remove_alpha_ios: true

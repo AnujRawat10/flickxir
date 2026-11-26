@@ -1,0 +1,35 @@
+[
+  {
+    "id": "cart_1",
+    "productId": "1",
+    "name": "Dolo 650 Tablet",
+    "weight": "15 tablets",
+    "price": 35,
+    "quantity": 2,
+    "imageUrl": "💊",
+    "category": "Pain Relief",
+    "inStock": true
+  },
+  {
+    "id": "cart_2",
+    "productId": "2",
+    "name": "Vicks Vaporub",
+    "weight": "50 ml",
+    "price": 115,
+    "quantity": 1,
+    "imageUrl": "🧴",
+    "category": "Cold & Cough",
+    "inStock": true
+  },
+  {
+    "id": "cart_3",
+    "productId": "4",
+    "name": "Band-Aid Strips",
+    "weight": "10 strips",
+    "price": 85,
+    "quantity": 1,
+    "imageUrl": "🩹",
+    "category": "First Aid",
+    "inStock": true
+  }
+]

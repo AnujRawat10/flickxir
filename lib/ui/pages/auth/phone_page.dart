@@ -35,7 +35,7 @@ class _PhonePageState extends State<PhonePage> {
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text(msg),
-        backgroundColor: ok ? const Color(0xFF7DD3C0) : Colors.red,
+        backgroundColor: ok ? const Color(0xFF2E7D7C) : Colors.red,
       ),
     );
 
@@ -74,7 +74,7 @@ class _PhonePageState extends State<PhonePage> {
                       width: 100,
                       height: 100,
                       decoration: BoxDecoration(
-                        color: const Color(0xFF3D6B64),
+                        color: const Color(0xFF2E7D7C),
                         borderRadius: BorderRadius.circular(20),
                       ),
                       child: Center(
@@ -85,7 +85,7 @@ class _PhonePageState extends State<PhonePage> {
                           errorBuilder: (_, __, ___) => const Icon(
                             Icons.shopping_bag_outlined,
                             size: 50,
-                            color: Color(0xFF7DD3C0),
+                            color: Color(0xFF2E7D7C),
                           ),
                         ),
                       ),
@@ -94,19 +94,30 @@ class _PhonePageState extends State<PhonePage> {
                   const SizedBox(height: 48),
                   // Title
                   const Text(
-                    'India\'s Last Minute App',
+                    'MediConnect',
                     style: TextStyle(
-                      fontSize: 28,
+                      fontSize: 32,
                       fontWeight: FontWeight.bold,
                       color: Colors.black87,
                     ),
                   ),
                   const SizedBox(height: 8),
                   Text(
+                    'Your trusted pharmacy delivery partner\nConnecting pharmacies with customers',
+                    style: TextStyle(
+                      fontSize: 15,
+                      color: Colors.grey[600],
+                      height: 1.4,
+                    ),
+                    textAlign: TextAlign.start,
+                  ),
+                  const SizedBox(height: 24),
+                  Text(
                     'Log in or Sign up',
                     style: TextStyle(
                       fontSize: 16,
-                      color: Colors.grey[600],
+                      fontWeight: FontWeight.w600,
+                      color: Colors.grey[800],
                     ),
                   ),
                   const SizedBox(height: 40),
@@ -122,7 +133,7 @@ class _PhonePageState extends State<PhonePage> {
                       hintText: 'Enter your 10-digit mobile number',
                       prefixIcon: const Icon(
                         Icons.phone_outlined,
-                        color: Color(0xFF7DD3C0),
+                        color: Color(0xFF2E7D7C),
                       ),
                       contentPadding: const EdgeInsets.symmetric(
                         horizontal: 16,
@@ -138,8 +149,8 @@ class _PhonePageState extends State<PhonePage> {
                     child: FilledButton(
                       onPressed: _loading ? null : _submit,
                       style: FilledButton.styleFrom(
-                        backgroundColor: const Color(0xFF7DD3C0),
-                        disabledBackgroundColor: const Color(0xFF7DD3C0).withOpacity(0.5),
+                        backgroundColor: const Color(0xFF2E7D7C),
+                        disabledBackgroundColor: const Color(0xFF2E7D7C).withOpacity(0.5),
                       ),
                       child: _loading
                           ? const SizedBox(
@@ -169,7 +180,7 @@ class _PhonePageState extends State<PhonePage> {
                         TextSpan(
                           text: 'Terms of Service',
                           style: TextStyle(
-                            color: Color(0xFF7DD3C0),
+                            color: Color(0xFF2E7D7C),
                             decoration: TextDecoration.underline,
                           ),
                         ),
@@ -177,7 +188,7 @@ class _PhonePageState extends State<PhonePage> {
                         TextSpan(
                           text: 'Privacy Policy',
                           style: TextStyle(
-                            color: Color(0xFF7DD3C0),
+                            color: Color(0xFF2E7D7C),
                             decoration: TextDecoration.underline,
                           ),
                         ),

@@ -182,9 +182,9 @@ class _OrdersPageState extends State<OrdersPage> {
                               child: OutlinedButton(
                                 onPressed: () {},
                                 style: OutlinedButton.styleFrom(
-                                  foregroundColor: const Color(0xFF7DD3C0),
+                                  foregroundColor: const Color(0xFF2E7D7C),
                                   side: const BorderSide(
-                                    color: Color(0xFF7DD3C0),
+                                    color: Color(0xFF2E7D7C),
                                   ),
                                   shape: RoundedRectangleBorder(
                                     borderRadius: BorderRadius.circular(8),

@@ -128,7 +128,7 @@ class _BannerCarouselState extends State<BannerCarousel> {
               height: 8,
               decoration: BoxDecoration(
                 color: _currentPage == index
-                    ? const Color(0xFF7DD3C0)
+                    ? const Color(0xFF2E7D7C)
                     : Colors.grey[300],
                 borderRadius: BorderRadius.circular(4),
               ),

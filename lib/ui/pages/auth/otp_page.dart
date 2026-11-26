@@ -114,7 +114,7 @@ class _OtpPageState extends State<OtpPage> {
                         focusedBorder: OutlineInputBorder(
                           borderRadius: BorderRadius.circular(12),
                           borderSide: const BorderSide(
-                            color: Color(0xFF7DD3C0),
+                            color: Color(0xFF2E7D7C),
                             width: 2,
                           ),
                         ),
@@ -141,7 +141,7 @@ class _OtpPageState extends State<OtpPage> {
                 child: FilledButton(
                   onPressed: _loading ? null : _verify,
                   style: FilledButton.styleFrom(
-                    backgroundColor: const Color(0xFF7DD3C0),
+                    backgroundColor: const Color(0xFF2E7D7C),
                   ),
                   child: _loading
                       ? const SizedBox(
@@ -174,7 +174,7 @@ class _OtpPageState extends State<OtpPage> {
                   child: const Text(
                     'Resend OTP',
                     style: TextStyle(
-                      color: Color(0xFF7DD3C0),
+                      color: Color(0xFF2E7D7C),
                       fontSize: 16,
                       fontWeight: FontWeight.w600,
                     ),

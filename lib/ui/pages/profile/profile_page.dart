@@ -23,14 +23,14 @@ class ProfilePage extends StatelessWidget {
                     width: 70,
                     height: 70,
                     decoration: BoxDecoration(
-                      color: const Color(0xFF7DD3C0).withOpacity(0.2),
+                      color: const Color(0xFF2E7D7C).withOpacity(0.2),
                       shape: BoxShape.circle,
                     ),
                     child: const Center(
                       child: Icon(
                         Icons.person,
                         size: 40,
-                        color: Color(0xFF7DD3C0),
+                        color: Color(0xFF2E7D7C),
                       ),
                     ),
                   ),
@@ -61,7 +61,7 @@ class ProfilePage extends StatelessWidget {
                   IconButton(
                     icon: const Icon(Icons.edit_outlined),
                     onPressed: () {},
-                    color: const Color(0xFF7DD3C0),
+                    color: const Color(0xFF2E7D7C),
                   ),
                 ],
               ),
@@ -112,7 +112,7 @@ class ProfilePage extends StatelessWidget {
                   trailing: Switch(
                     value: false,
                     onChanged: (val) {},
-                    activeColor: const Color(0xFF7DD3C0),
+                    activeColor: const Color(0xFF2E7D7C),
                   ),
                 ),
               ],

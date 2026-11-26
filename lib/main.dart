@@ -17,13 +17,13 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Blinkit Clone',
+      title: 'MediConnect - Pharmacy Delivery',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF7DD3C0),
-          primary: const Color(0xFF7DD3C0),
-          secondary: const Color(0xFF3D6B64),
+          seedColor: const Color(0xFF2E7D7C),
+          primary: const Color(0xFF2E7D7C),
+          secondary: const Color(0xFF1A5F5E),
         ),
         useMaterial3: true,
         appBarTheme: const AppBarTheme(
@@ -38,7 +38,7 @@ class MyApp extends StatelessWidget {
         ),
         filledButtonTheme: FilledButtonThemeData(
           style: FilledButton.styleFrom(
-            backgroundColor: const Color(0xFF7DD3C0),
+            backgroundColor: const Color(0xFF2E7D7C),
             foregroundColor: Colors.white,
             minimumSize: const Size(double.infinity, 50),
             shape: RoundedRectangleBorder(
@@ -59,7 +59,7 @@ class MyApp extends StatelessWidget {
           ),
           focusedBorder: OutlineInputBorder(
             borderRadius: BorderRadius.circular(12),
-            borderSide: const BorderSide(color: Color(0xFF7DD3C0), width: 2),
+            borderSide: const BorderSide(color: Color(0xFF2E7D7C), width: 2),
           ),
           errorBorder: OutlineInputBorder(
             borderRadius: BorderRadius.circular(12),

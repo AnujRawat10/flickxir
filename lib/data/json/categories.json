@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "name": "Pain Relief",
+    "imageUrl": "💊",
+    "color": "#BBDEFB",
+    "description": "Medicines for pain and fever relief"
+  },
+  {
+    "id": "2",
+    "name": "Cold & Cough",
+    "imageUrl": "🤧",
+    "color": "#C8E6C9",
+    "description": "Treatment for cold, cough, and flu"
+  },
+  {
+    "id": "3",
+    "name": "Vitamins & Supplements",
+    "imageUrl": "💉",
+    "color": "#FFE0B2",
+    "description": "Essential vitamins and dietary supplements"
+  },
+  {
+    "id": "4",
+    "name": "First Aid",
+    "imageUrl": "🩹",
+    "color": "#FFECB3",
+    "description": "First aid essentials and wound care"
+  },
+  {
+    "id": "5",
+    "name": "Personal Care",
+    "imageUrl": "🧴",
+    "color": "#FFCDD2",
+    "description": "Personal hygiene and care products"
+  },
+  {
+    "id": "6",
+    "name": "Baby Care",
+    "imageUrl": "🍼",
+    "color": "#E1BEE7",
+    "description": "Baby care products and essentials"
+  }
+]

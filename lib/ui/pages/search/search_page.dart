@@ -105,7 +105,7 @@ class _SearchPageState extends State<SearchPage> {
                     },
                     child: const Text(
                       'Clear',
-                      style: TextStyle(color: Color(0xFF7DD3C0)),
+                      style: TextStyle(color: Color(0xFF2E7D7C)),
                     ),
                   ),
                 ],

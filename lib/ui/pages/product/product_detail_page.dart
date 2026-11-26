@@ -207,7 +207,7 @@ class _ProductDetailPageState extends State<ProductDetailPage> {
               // Quantity Selector
               Container(
                 decoration: BoxDecoration(
-                  border: Border.all(color: const Color(0xFF7DD3C0)),
+                  border: Border.all(color: const Color(0xFF2E7D7C)),
                   borderRadius: BorderRadius.circular(12),
                 ),
                 child: Row(
@@ -219,7 +219,7 @@ class _ProductDetailPageState extends State<ProductDetailPage> {
                           setState(() => _quantity--);
                         }
                       },
-                      color: const Color(0xFF7DD3C0),
+                      color: const Color(0xFF2E7D7C),
                     ),
                     Container(
                       padding: const EdgeInsets.symmetric(horizontal: 12),
@@ -236,7 +236,7 @@ class _ProductDetailPageState extends State<ProductDetailPage> {
                       onPressed: () {
                         setState(() => _quantity++);
                       },
-                      color: const Color(0xFF7DD3C0),
+                      color: const Color(0xFF2E7D7C),
                     ),
                   ],
                 ),
@@ -251,13 +251,13 @@ class _ProductDetailPageState extends State<ProductDetailPage> {
                       ScaffoldMessenger.of(context).showSnackBar(
                         const SnackBar(
                           content: Text('Added to cart'),
-                          backgroundColor: Color(0xFF7DD3C0),
+                          backgroundColor: Color(0xFF2E7D7C),
                           duration: Duration(seconds: 2),
                         ),
                       );
                     },
                     style: FilledButton.styleFrom(
-                      backgroundColor: const Color(0xFF7DD3C0),
+                      backgroundColor: const Color(0xFF2E7D7C),
                     ),
                     icon: const Icon(Icons.shopping_cart_outlined),
                     label: Text(
@@ -286,7 +286,7 @@ class _ProductDetailPageState extends State<ProductDetailPage> {
             icon,
             style: const TextStyle(
               fontSize: 16,
-              color: Color(0xFF7DD3C0),
+              color: Color(0xFF2E7D7C),
             ),
           ),
           const SizedBox(width: 8),

@@ -97,7 +97,7 @@ class _CategoryProductsPageState extends State<CategoryProductsPage> {
                                   title: Text(option),
                                   value: option,
                                   groupValue: _sortBy,
-                                  activeColor: const Color(0xFF7DD3C0),
+                                  activeColor: const Color(0xFF2E7D7C),
                                   onChanged: (val) {
                                     setState(() => _sortBy = val!);
                                     Navigator.pop(context);

@@ -161,7 +161,7 @@ class _CartPageState extends State<CartPage> {
                               Container(
                                 decoration: BoxDecoration(
                                   border: Border.all(
-                                    color: const Color(0xFF7DD3C0),
+                                    color: const Color(0xFF2E7D7C),
                                   ),
                                   borderRadius: BorderRadius.circular(8),
                                 ),
@@ -171,7 +171,7 @@ class _CartPageState extends State<CartPage> {
                                       icon: const Icon(Icons.remove, size: 18),
                                       onPressed: () =>
                                           _updateQuantity(index, -1),
-                                      color: const Color(0xFF7DD3C0),
+                                      color: const Color(0xFF2E7D7C),
                                       padding: const EdgeInsets.all(4),
                                       constraints: const BoxConstraints(
                                         minWidth: 32,
@@ -192,7 +192,7 @@ class _CartPageState extends State<CartPage> {
                                     IconButton(
                                       icon: const Icon(Icons.add, size: 18),
                                       onPressed: () => _updateQuantity(index, 1),
-                                      color: const Color(0xFF7DD3C0),
+                                      color: const Color(0xFF2E7D7C),
                                       padding: const EdgeInsets.all(4),
                                       constraints: const BoxConstraints(
                                         minWidth: 32,
@@ -282,7 +282,7 @@ class _CartPageState extends State<CartPage> {
                                   style: const TextStyle(
                                     fontSize: 18,
                                     fontWeight: FontWeight.bold,
-                                    color: Color(0xFF7DD3C0),
+                                    color: Color(0xFF2E7D7C),
                                   ),
                                 ),
                               ],
@@ -300,7 +300,7 @@ class _CartPageState extends State<CartPage> {
                               // TODO: Navigate to checkout
                             },
                             style: FilledButton.styleFrom(
-                              backgroundColor: const Color(0xFF7DD3C0),
+                              backgroundColor: const Color(0xFF2E7D7C),
                             ),
                             child: const Text(
                               'Proceed to Checkout',

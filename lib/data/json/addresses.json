@@ -1,0 +1,30 @@
+[
+  {
+    "id": "addr_1",
+    "type": "Home",
+    "name": "John Doe",
+    "phone": "+91 9876543210",
+    "address": "B-123, Sector 10, Ghaziabad, UP - 201001",
+    "landmark": "Near City Mall",
+    "city": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "pincode": "201001",
+    "isDefault": true,
+    "lat": 28.6692,
+    "lng": 77.4538
+  },
+  {
+    "id": "addr_2",
+    "type": "Office",
+    "name": "John Doe",
+    "phone": "+91 9876543210",
+    "address": "Tower A, IT Park, Noida, UP - 201301",
+    "landmark": "Opposite Metro Station",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "pincode": "201301",
+    "isDefault": false,
+    "lat": 28.5355,
+    "lng": 77.3910
+  }
+]

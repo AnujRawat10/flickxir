@@ -51,7 +51,7 @@ class _CheckoutPageState extends State<CheckoutPage> {
                   onChanged: (val) {
                     setState(() => _selectedAddress = val!);
                   },
-                  activeColor: const Color(0xFF7DD3C0),
+                  activeColor: const Color(0xFF2E7D7C),
                   title: Row(
                     children: [
                       Container(
@@ -60,7 +60,7 @@ class _CheckoutPageState extends State<CheckoutPage> {
                           vertical: 4,
                         ),
                         decoration: BoxDecoration(
-                          color: const Color(0xFF7DD3C0).withOpacity(0.1),
+                          color: const Color(0xFF2E7D7C).withOpacity(0.1),
                           borderRadius: BorderRadius.circular(4),
                         ),
                         child: Text(
@@ -68,7 +68,7 @@ class _CheckoutPageState extends State<CheckoutPage> {
                           style: const TextStyle(
                             fontSize: 12,
                             fontWeight: FontWeight.w600,
-                            color: Color(0xFF7DD3C0),
+                            color: Color(0xFF2E7D7C),
                           ),
                         ),
                       ),
@@ -94,7 +94,7 @@ class _CheckoutPageState extends State<CheckoutPage> {
                 icon: const Icon(Icons.add_circle_outline),
                 label: const Text('Add New Address'),
                 style: TextButton.styleFrom(
-                  foregroundColor: const Color(0xFF7DD3C0),
+                  foregroundColor: const Color(0xFF2E7D7C),
                 ),
               ),
             ),
@@ -105,12 +105,12 @@ class _CheckoutPageState extends State<CheckoutPage> {
               leading: Container(
                 padding: const EdgeInsets.all(8),
                 decoration: BoxDecoration(
-                  color: const Color(0xFF7DD3C0).withOpacity(0.1),
+                  color: const Color(0xFF2E7D7C).withOpacity(0.1),
                   borderRadius: BorderRadius.circular(8),
                 ),
                 child: const Icon(
                   Icons.access_time,
-                  color: Color(0xFF7DD3C0),
+                  color: Color(0xFF2E7D7C),
                 ),
               ),
               title: const Text(
@@ -134,7 +134,7 @@ class _CheckoutPageState extends State<CheckoutPage> {
                   onChanged: (val) {
                     setState(() => _selectedPayment = val!);
                   },
-                  activeColor: const Color(0xFF7DD3C0),
+                  activeColor: const Color(0xFF2E7D7C),
                   secondary: Icon(method['icon'], color: Colors.grey[700]),
                   title: Text(
                     method['name'],
@@ -257,7 +257,7 @@ class _CheckoutPageState extends State<CheckoutPage> {
                       );
                     },
                     style: FilledButton.styleFrom(
-                      backgroundColor: const Color(0xFF7DD3C0),
+                      backgroundColor: const Color(0xFF2E7D7C),
                     ),
                     child: const Text(
                       'Place Order',
